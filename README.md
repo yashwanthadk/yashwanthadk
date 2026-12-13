@@ -1,15 +1,17 @@
-👋 Hey, I'm Yashwantha dk!
+👋 Hey, I'm Yashwantha DK!
 
 🚀 Aspiring AI Engineer | Data Science Enthusiast | CSE Student
 
-💡 Passionate about transforming ideas into intelligent solutions through Data Science, Machine Learning, and Artificial Intelligence.
+💡 Passionate about transforming ideas into intelligent solutions through **Data Science, Machine Learning, and Artificial Intelligence.**
 
-I enjoy learning new technologies, solving problems, and building real-world projects that make a difference.
+I enjoy learning new technologies, solving problems, and building real-world projects that make a difference
 
-- 🧠 Handwritten Digit Recognition – Building an ANN model using TensorFlow and Keras.
-- 📊 Student Dropout Prediction – Predicting student dropout using Machine Learning.
-- 🌪️ Disaster Relief Resource Management System – Developing a system to manage disaster relief resources.
-- 🤖 AI-Based Applications – Exploring practical applications of Artificial Intelligence.
+🛠️ My Projects
+
+- 🧠 **Handwritten Digit Recognition** – Building an ANN model using TensorFlow and Keras.
+- 📊 **Student Dropout Prediction** – Predicting student dropout using Machine Learning.
+- 🌪️ **Disaster Relief Resource Management System** – Developing a system to manage disaster relief resources.
+- 🤖 **AI-Based Applications** – Exploring practical applications of Artificial Intelligence.
 
 📖 Currently Exploring
 
@@ -20,7 +22,7 @@ I enjoy learning new technologies, solving problems, and building real-world pro
 - Real-world Software Development
 
 
-
+⭐ *"Learning every day, building every day, growing every day."*
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yashwanthadk) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/yashwanthadk) 
 
