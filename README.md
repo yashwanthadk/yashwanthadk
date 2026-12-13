@@ -1,5 +1,24 @@
-# 💫 About Me:
-Hi, I'm Yashwanth 👋<br><br>🚀 Aspiring Data Scientist | AI & Machine Learning Enthusiast<br><br>I'm a Computer Science Engineering student passionate about building intelligent solutions using Data Science, Artificial Intelligence, and Machine Learning.<br>
+👋 Hey, I'm Yashwantha dk!
+
+🚀 Aspiring AI Engineer | Data Science Enthusiast | CSE Student
+
+💡 Passionate about transforming ideas into intelligent solutions through Data Science, Machine Learning, and Artificial Intelligence.
+
+I enjoy learning new technologies, solving problems, and building real-world projects that make a difference.
+
+- 🧠 Handwritten Digit Recognition – Building an ANN model using TensorFlow and Keras.
+- 📊 Student Dropout Prediction – Predicting student dropout using Machine Learning.
+- 🌪️ Disaster Relief Resource Management System – Developing a system to manage disaster relief resources.
+- 🤖 AI-Based Applications – Exploring practical applications of Artificial Intelligence.
+
+📖 Currently Exploring
+
+- Deep Learning & Neural Networks
+- Data Structures and Algorithms
+- Data Analytics with Power BI
+- AI Engineering & Generative AI
+- Real-world Software Development
+
 
 
 ## 🌐 Socials:
